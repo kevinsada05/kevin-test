@@ -5,7 +5,7 @@ sudo apt update -y && sudo apt upgrade -y
 sudo apt install -y php php-mbstring php-xml php-bcmath php-curl php-mysql mysql-server composer git unzip
 
 if [ ! -d /var/www/kevin-test ]; then
-  sudo git clone https://github.com/kevinsada/kevin-test.git /var/www/kevin-test
+  sudo git clone https://github.com/kevinsada05/kevin-test.git /var/www/kevin-test
 fi
 
 cd /var/www/kevin-test
