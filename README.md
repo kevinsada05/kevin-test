@@ -7,7 +7,7 @@ tables/columns can be different from the sheet, mapping is defined in db config.
 
 clone & install deps
 
-git clone <repo>
+git clone https://github.com/kevinsada05/kevin-test.git
 cd kevin-test
 composer install
 cp .env.example .env
